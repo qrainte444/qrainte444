@@ -7,7 +7,7 @@
 
 <br>
 
-<img src="./workstation.gif" width="550" alt="Retro PS1 IT Workstation" />
+<img src="./workstation.gif.gif" width="550" alt="Retro PS1 IT Workstation" />
 
 <br><br>
 
