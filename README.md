@@ -7,7 +7,7 @@
 
 # Q R A I N T E
 
-### I.T. C H R O N I C L E S
+### Up Your Bandwidth
 
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=3000&pause=1000&color=7CFF90&center=true&vCenter=true&width=650&lines=INITIALIZING+PLAYER+DATA...;LOADING+SYSTEM+FILES...;WELCOME+TO+QRAINTE_OS;PRESS+START_" alt="System Boot Animation"/>
 
